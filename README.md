@@ -48,7 +48,7 @@ Os dois discos têm o mesmo jogo; use o da sua interface (um não roda na interf
 
 **Beta 48 (TR-DOS 4.12) ou CBI-95:** ligue o Spectrum com o `kabulspy_beta48.trd` no drive A e o jogo carrega sozinho. Com a máquina já ligada: `RANDOMIZE USR 15360` e depois `RUN`.
 
-Depois do título, cada tecla mostra a missão, o resumo dos comandos e o jogo. Escreva VERBO + OBJETO (`EXAMINAR PLACA`, `COMPRAR PASSAGEM`); bastam as 5 primeiras letras de cada palavra, sem acentos. `SALVAR` e `CARREGAR` gravam e recuperam a partida no disco; `MUSICA` liga e desliga a música. No 128K as salas visitadas ficam na memória; a música toca no chip AY (128K, ou 48K com interface AY). Testado em emulação; ainda não em hardware real.
+Depois do título, cada tecla mostra a missão, o resumo dos comandos e o jogo. Escreva VERBO + OBJETO (`EXAMINAR PLACA`, `COMPRAR PASSAGEM`); bastam as 5 primeiras letras de cada palavra, sem acentos. `SALVAR` e `CARREGAR` gravam e recuperam a partida no disco; `MUSICA` liga e desliga a música. No 128K as salas visitadas ficam na memória; a música toca no chip AY (128K, ou 48K com interface AY). Testado em emulação e, em parte, em hardware real (ZX Spectrum 48K e 128).
 
 **Travou?** Digite DICA no jogo: em muitos lugares ele dá uma pista. Se ainda assim não sair do lugar, deixe um comentário na [página do itch.io](https://asapreta.itch.io/kabul-spy-zx-spectrum) pedindo a dica, ou a solução completa se preferir.
 
@@ -109,7 +109,7 @@ Both disks hold the same game; use the one for your interface (one will not run 
 
 **Beta 48 (TR-DOS 4.12) or CBI-95:** switch on the Spectrum with `kabulspy_en_beta48.trd` in drive A and the game loads by itself. If the machine is already on: `RANDOMIZE USR 15360`, then `RUN`.
 
-After the title, each key press shows the mission, the command summary and then the game. Type VERB + OBJECT (`EXAMINE SIGN`, `BUY TICKET`); the first five letters of each word are enough. `SAVE` and `LOAD` store and recover the game on the disk, so leave it write-enabled; `MUSIC` turns the music on and off. On a 128K, places you have visited stay in memory. Music needs an AY chip (a 128K, or a 48K with an AY interface). Tested in emulation; not yet on real hardware.
+After the title, each key press shows the mission, the command summary and then the game. Type VERB + OBJECT (`EXAMINE SIGN`, `BUY TICKET`); the first five letters of each word are enough. `SAVE` and `LOAD` store and recover the game on the disk, so leave it write-enabled; `MUSIC` turns the music on and off. On a 128K, places you have visited stay in memory. Music needs an AY chip (a 128K, or a 48K with an AY interface). Tested in emulation and partly on real hardware (ZX Spectrum 48K and 128).
 
 **Stuck?** Type HINT: in many places the game gives you a clue. If that isn't enough, leave a comment on the [itch.io page](https://asapreta.itch.io/kabul-spy-zx-spectrum) asking for a hint, or for the full solution if you prefer.
 
